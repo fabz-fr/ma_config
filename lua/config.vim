@@ -43,6 +43,8 @@ set breakindent
 " Save undo history in path `undodir`
 set undofile
 
+set undolevels=1000
+
 " Stop using swap file (swap file are temporary file that can be retrieved if vim crashes)
 set noswapfile
 
@@ -640,3 +642,7 @@ function! FormatXml()
 endfunction
 command! FormatXml call FormatXml()
 
+
+" configure buffers when opening diff view 
+" Active le wrap et déplie tout sur TOUTES les fenêtres en mode diff
+autocmd VimEnter,FilterWritePost * if &diff | windo setlocal wrap | normal! zR | endif
