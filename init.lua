@@ -90,7 +90,7 @@ later(function()   add({ source = 'fabz-fr/hlpatterns.nvim'}) end)
 later(function()   add({ source = 'fabz-fr/call_hierarchy.nvim'}) end)
 later(function()   add({ source = 'folke/flash.nvim'}) end)
 later(function()   add({ source = 'tpope/vim-fugitive'}) end)
-now(function()   add({ source = 'LunarVim/bigfile.nvim'}) end)
+-- now(function()   add({ source = 'LunarVim/bigfile.nvim'}) end)
 
 ---@format enable
 
@@ -682,20 +682,20 @@ vim.keymap.set('n', '<leader>to', function() vim.opt.scrolloff = 999 - vim.o.scr
 
 
 -- default config
-now(function()   
-    require("bigfile").setup {
-        filesize = 2, -- size of the file in MiB, the plugin round file sizes to the closest MiB
-        pattern = { "*" }, -- autocmd pattern or function see <### Overriding the detection of big files>
-        features = { -- features to disable
-            "indent_blankline",
-            "illuminate",
-            "lsp",
-            "treesitter",
-            "syntax",
-            "matchparen",
-            "vimopts",
-            "filetype",
-        },
-    }
-end)
+-- now(function()   
+--     require("bigfile").setup {
+--         filesize = 2, -- size of the file in MiB, the plugin round file sizes to the closest MiB
+--         pattern = { "*" }, -- autocmd pattern or function see <### Overriding the detection of big files>
+--         features = { -- features to disable
+--             "indent_blankline",
+--             "illuminate",
+--             "lsp",
+--             "treesitter",
+--             "syntax",
+--             "matchparen",
+--             "vimopts",
+--             "filetype",
+--         },
+--     }
+-- end)
 
